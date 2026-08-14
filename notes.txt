@@ -1,3 +1,4 @@
 1. Git is used to track changes in a project.
 2. git add stages changes before they are committed.
 3. git commit saves a snapshot of the staged changes in Git history.
+4. git add stages the changes, git commit saves the staged changes in the local Git history, and git push uploads the commits to the remote GitHub repository.
